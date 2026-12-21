@@ -6,7 +6,7 @@ set $mod Mod4
 
 # Preferred applications
 set $term ghostty
-set $browser zen-browser
+set $browser google-chrome-stable
 set $files dolphin
 
 # Font for window titles
@@ -147,7 +147,7 @@ bindsym $mod+Shift+d exec --no-startup-id $HOME/.config/rofi/bin/runner
 
 # App shortcuts (from Hyprland & Mydotfiles)
 bindsym $mod+b exec --no-startup-id $browser
-bindsym $mod+Shift+b exec --no-startup-id $browser --private-window
+bindsym $mod+Shift+b exec --no-startup-id $browser --incognito
 bindsym $mod+e exec --no-startup-id $files
 
 # Screenshots (maim + xclip; matches Hyprland SUPER+P)

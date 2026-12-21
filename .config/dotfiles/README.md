@@ -19,7 +19,7 @@ gitdf checkout
 - **Notifications**: `dunst`
 - **Compositor**: `picom` (NVIDIA GLX + VSync + fullscreen unredirect)
 - **Terminal & Shell**: `ghostty`, `zsh` (Oh My Zsh + `zsh-autosuggestions` + `zsh-syntax-highlighting`), `starship`, `eza`, `zoxide`, `fzf`, `thefuck`
-- **Apps**: `zen-browser`, `dolphin`, `neovim`
+- **Apps**: `google-chrome-stable`, `zen-browser`, `dolphin`, `neovim`
 
 ## Arch Packages
 ```bash
