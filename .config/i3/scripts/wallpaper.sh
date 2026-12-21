@@ -20,3 +20,8 @@ elif [[ -f "$WP_H" ]]; then
 elif [[ -f "$FALLBACK" ]]; then
     feh --no-fehbg --bg-fill "$FALLBACK"
 fi
+
+# Refresh cached dual-monitor lockscreen image in the background if wallpapers changed
+if [[ -x "$HOME/.config/i3/scripts/build-lockscreen.sh" ]]; then
+    "$HOME/.config/i3/scripts/build-lockscreen.sh" >/dev/null 2>&1 &
+fi

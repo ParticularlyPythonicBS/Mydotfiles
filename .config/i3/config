@@ -122,7 +122,8 @@ exec --no-startup-id sh -c 'command -v dex >/dev/null && dex --autostart --envir
 # Notification daemon
 exec --no-startup-id dunst
 
-# Auto-lock on suspend/idle
+# Auto-lock on idle (10 min) & display standby (15 min), plus lock on suspend
+exec_always --no-startup-id sh -c 'command -v xset >/dev/null && xset s 600 5 dpms 900 900 900'
 exec --no-startup-id sh -c 'command -v xss-lock >/dev/null && xss-lock --transfer-sleep-lock -- $HOME/.config/i3/scripts/lock.sh'
 
 # Compositor (NVIDIA GLX + VSync)
