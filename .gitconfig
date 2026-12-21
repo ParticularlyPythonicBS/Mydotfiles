@@ -1,0 +1,79 @@
+[user]
+	email = anil@anilr.dev
+	name = ParticularlyPythonicBS
+[core]
+	editor = nvim
+[help]
+	autocorrect = prompt
+[rerere]
+	enabled = true
+[init]
+	defaultBranch = main
+[fetch]
+	prune = true
+[diff]
+	colorMoved = default
+[filter "lfs"]
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
+[push]
+	autoSetupRemote = true
+[credential "https://github.com"]
+	helper = 
+	helper = !/usr/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper = 
+	helper = !/usr/bin/gh auth git-credential
+[alias]
+	a = add
+	ai = add --interactive
+	b = branch
+	ba = branch --all
+	bav = branch --all --verbose
+	bd = branch --delete
+	bdd = branch -D
+	bm = branch --move
+	br = branch --remotes
+	c = commit
+	ca = commit --all
+	cm = commit -m
+	cam = commit -am
+	amend = commit --amend --no-edit
+	cl = clone
+	cld = clone --depth 1
+	cp = cherry-pick
+	d = diff
+	f = fetch
+	fo = fetch origin
+	l = log --oneline
+	lg = log --oneline --graph --decorate
+	lgt = log --graph --pretty='%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit --all
+	m = merge
+	o = checkout
+	ob = checkout -b
+	ps = push
+	psu = push --set-upstream
+	pl = pull
+	plr = pull --rebase
+	rb = rebase
+	rbi = rebase --interactive
+	re = reset
+	r = remote
+	rv = remote --verbose
+	s = status
+	sb = status -s -b
+	sa = stash apply
+	sl = stash list
+	sp = stash pop
+	sps = stash push
+	sw = stash show
+	w = show
+	wo = show --oneline
+	aliases = !git config -l | grep alias | cut -c 7-
+	branches = branch --all
+	remotes = remote --verbose
+	contributors = shortlog --summary --numbered
+	go = "!f() { git checkout -b \"$1\" 2> /dev/null || git checkout \"$1\"; }; f"
+	dm = "!git branch --merged | grep -v '\\*' | xargs -n 1 git branch -d"

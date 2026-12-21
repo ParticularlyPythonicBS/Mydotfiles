@@ -1,0 +1,18 @@
+# Ghostty configuration — Catppuccin Mocha
+
+theme = Catppuccin Mocha
+
+font-family = JetBrainsMono Nerd Font
+font-size = 11
+
+window-decoration = false
+window-padding-x = 10
+window-padding-y = 8
+background-opacity = 0.95
+
+cursor-style = bar
+cursor-style-blink = true
+
+scrollback-limit = 10000
+confirm-close-surface = false
+copy-on-select = clipboard

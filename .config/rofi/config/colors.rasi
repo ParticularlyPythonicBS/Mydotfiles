@@ -1,0 +1,14 @@
+/* Catppuccin Mocha palette for Rofi (adapted from Mydotfiles) */
+* {
+    BG:    #1e1e2eff;
+    BGA:   #89b4faff;
+    FG:    #cdd6f4ff;
+    FGA:   #f38ba8ff;
+    BDR:   #b4befeff;
+    SEL:   #1e1e2eff;
+    SRF:   #313244ff;
+    UGT:   #f38ba8ff;
+    IMG:   #f9e2afff;
+    OFF:   #6c7086ff;
+    ON:    #a6e3a1ff;
+}

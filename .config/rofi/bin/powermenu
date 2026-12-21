@@ -1,0 +1,36 @@
+#!/usr/bin/env bash
+# Catppuccin Mocha Rofi Powermenu (adapted from Mydotfiles for i3 + PipeWire)
+
+set -euo pipefail
+
+uptime=$(uptime -p | sed -e 's/up //g')
+
+lock="  Lock"
+suspend="󰤄  Suspend"
+logout="󰍃  Logout"
+reboot="  Reboot"
+shutdown="⏻  Shutdown"
+
+options="$lock\n$suspend\n$logout\n$reboot\n$shutdown"
+
+chosen="$(printf '%b' "$options" | rofi -dmenu -i -p "Up: $uptime" -theme "$HOME/.config/rofi/config/powermenu.rasi")" || exit 0
+
+case "$chosen" in
+    "$lock")
+        exec "$HOME/.config/i3/scripts/lock.sh"
+        ;;
+    "$suspend")
+        command -v playerctl >/dev/null 2>&1 && playerctl pause 2>/dev/null || true
+        command -v wpctl >/dev/null 2>&1 && wpctl set-mute @DEFAULT_AUDIO_SINK@ 1 2>/dev/null || true
+        systemctl suspend
+        ;;
+    "$logout")
+        i3-msg exit
+        ;;
+    "$reboot")
+        systemctl reboot
+        ;;
+    "$shutdown")
+        systemctl poweroff
+        ;;
+esac

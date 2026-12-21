@@ -1,0 +1,75 @@
+/* Powermenu theme — Catppuccin Mocha (adapted from Mydotfiles) */
+configuration {
+    show-icons:                     false;
+    click-to-exit:                  true;
+    location:                       0;
+}
+
+@import "font.rasi"
+@import "colors.rasi"
+
+window {
+    transparency:                   "real";
+    background-color:               @BG;
+    text-color:                     @FG;
+    border:                         2px;
+    border-color:                   @BDR;
+    border-radius:                  12px;
+    width:                          320px;
+}
+
+inputbar {
+    children:                       [ prompt ];
+    background-color:               @BG;
+    padding:                        0px 0px 8px 0px;
+}
+
+prompt {
+    enabled:                        true;
+    background-color:               @SRF;
+    text-color:                     @BDR;
+    padding:                        10px 14px;
+    border-radius:                  8px;
+    expand:                         true;
+    horizontal-align:               0.5;
+}
+
+listview {
+    background-color:               @BG;
+    columns:                        1;
+    lines:                          5;
+    spacing:                        6px;
+    cycle:                          true;
+    dynamic:                        true;
+    layout:                         vertical;
+    scrollbar:                      false;
+}
+
+mainbox {
+    background-color:               @BG;
+    children:                       [ inputbar, listview ];
+    spacing:                        8px;
+    padding:                        16px;
+}
+
+element {
+    background-color:               @BG;
+    text-color:                     @FG;
+    border-radius:                  8px;
+    padding:                        10px 14px;
+}
+
+element-text {
+    background-color:               inherit;
+    text-color:                     inherit;
+    font:                           "JetBrainsMono Nerd Font 12";
+    expand:                         true;
+    horizontal-align:               0;
+    vertical-align:                 0.5;
+}
+
+element selected {
+    background-color:               @BGA;
+    text-color:                     @SEL;
+    border-radius:                  8px;
+}

@@ -1,0 +1,20 @@
+configuration {
+    modi: "drun,run,window";
+    font: "Iosevka Nerd Font 12";
+    show-icons: true;
+    icon-theme: "breeze-dark";
+    terminal: "ghostty";
+    drun-display-format: "{name}";
+    disable-history: false;
+    click-to-exit: true;
+    timeout {
+        action: "kb-cancel";
+        delay: 0;
+    }
+    filebrowser {
+        directories-first: true;
+        sorting-method: "name";
+    }
+}
+
+@theme "~/.config/rofi/config/launcher.rasi"
