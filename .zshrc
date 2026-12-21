@@ -33,7 +33,15 @@ if [[ "$TERM" != "dumb" ]]; then
 fi
 command -v zoxide >/dev/null 2>&1 && eval "$(zoxide init zsh)"
 command -v fzf >/dev/null 2>&1 && source <(fzf --zsh)
-command -v thefuck >/dev/null 2>&1 && eval "$(thefuck --alias)"
+
+# Lazy-load thefuck (~150ms faster shell startup; loads on first `fuck` invocation)
+if command -v thefuck >/dev/null 2>&1; then
+    fuck() {
+        unfunction fuck
+        eval "$(thefuck --alias)"
+        fuck "$@"
+    }
+fi
 
 # Personal aliases
 [[ -f "$HOME/.aliases" ]] && source "$HOME/.aliases"
