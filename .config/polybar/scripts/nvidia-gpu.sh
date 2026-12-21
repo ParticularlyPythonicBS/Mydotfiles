@@ -16,5 +16,5 @@ USED=$(echo "$USED" | tr -d ' ')
 TOTAL=$(echo "$TOTAL" | tr -d ' ')
 
 if [[ -n "$TEMP" && -n "$USED" && -n "$TOTAL" ]]; then
-    printf "%s°C %s/%sM\n" "$TEMP" "$USED" "$TOTAL"
+    printf "%.0f°C %s/%sM\n" "$TEMP" "$USED" "$TOTAL"
 fi
