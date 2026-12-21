@@ -230,7 +230,7 @@ bindsym $mod+Shift+minus move scratchpad
 bindsym $mod+minus       scratchpad show
 
 ########################################
-# Workspaces & Monitor Pinning         #
+# Workspaces                           #
 ########################################
 
 set $ws1  "1"
@@ -242,19 +242,6 @@ set $ws6  "6"
 set $ws7  "7"
 set $ws8  "8"
 set $ws9  "9"
-
-# Primary horizontal monitor (DP-2, 165Hz)
-workspace $ws1 output DP-2
-workspace $ws2 output DP-2
-workspace $ws3 output DP-2
-workspace $ws4 output DP-2
-workspace $ws5 output DP-2
-workspace $ws6 output DP-2
-workspace $ws7 output DP-2
-
-# Vertical side monitor (DP-4, 180Hz)
-workspace $ws8 output DP-4
-workspace $ws9 output DP-4
 
 # Switch to workspace
 bindsym $mod+1 workspace number $ws1
